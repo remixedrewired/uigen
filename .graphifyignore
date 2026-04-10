@@ -1,0 +1,5 @@
+# .graphifyignore
+.next/
+node_modules/
+dist/
+*.generated.py
